@@ -30,4 +30,6 @@ Testmiljø for APIet er tilgjengelig på: https://testapi.fiskeridir.no/weight-r
 * Gyldige `vesselId` kan hentes fra testmiljøet til vessel-api: https://testapi.fiskeridir.no/vessel-api/
 * Gyldige `locationId` kan hentes fra testmiljøet til buyer-api: https://testapi.fiskeridir.no/buyer-api/
 
+For at meldingen skal være gyldig må også `instrumentID` tilhøre en gitt `locationId`. Kontakt oss så tildeler vi en test-organisasjon som dere kan repporteres på.
+
 Kontakt epost: tfa@fiskeridir.no
